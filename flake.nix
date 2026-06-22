@@ -53,7 +53,7 @@
             # avt is pinned as a git dependency (the sixel- and Kitty-capable
             # fork), so Nix needs the hash of its fetched source to vendor it.
             outputHashes = {
-              "avt-0.18.0" = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
+              "avt-0.18.0" = "sha256-ozNymZ1pKtxFBvKTE+mc2KRX4xEdTMYqwqw5P78cDvc=";
             };
           };
         };
