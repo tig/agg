@@ -25,9 +25,10 @@ rust-version = "1.85.0"
 
 [dependencies]
 anyhow = "1.0.102"
-# Sixel-capable fork of asciinema/avt: exposes vt.images() so agg reads decoded
-# sixel from the terminal instead of re-parsing the byte stream.
-avt = { git = "https://github.com/tig/avt", rev = "87036d1a82688942c80201a3be2102b7851fe0cb" }
+# Sixel- and Kitty-capable fork of asciinema/avt: exposes vt.images() so agg
+# reads decoded sixel and Kitty graphics from the terminal instead of re-parsing
+# the byte stream.
+avt = { git = "https://github.com/tig/avt", rev = "0ba95217bd6bcd3a5d8b67cf3c3e5e1200caea4f" }
 clap = { version = "4.6.1", features = ["derive"] }
 env_logger = "0.11.10"
 fontdb = "0.23.0"
