@@ -28,7 +28,7 @@ anyhow = "1.0.102"
 # Sixel- and Kitty-capable fork of asciinema/avt: exposes vt.images() so agg
 # reads decoded sixel and Kitty graphics from the terminal instead of re-parsing
 # the byte stream.
-avt = { git = "https://github.com/tig/avt", rev = "9c9c4a6b84cc489d4e2ff814732c4ea3561b1dff" }
+avt = { git = "https://github.com/tig/avt", rev = "ed271f9e0daf36848a1425e3251837c59113fb98" }
 clap = { version = "4.6.1", features = ["derive"] }
 env_logger = "0.11.10"
 fontdb = "0.23.0"

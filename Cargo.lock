@@ -136,7 +136,7 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 [[package]]
 name = "avt"
 version = "0.18.0"
-source = "git+https://github.com/tig/avt?rev=9c9c4a6b84cc489d4e2ff814732c4ea3561b1dff#9c9c4a6b84cc489d4e2ff814732c4ea3561b1dff"
+source = "git+https://github.com/tig/avt?rev=ed271f9e0daf36848a1425e3251837c59113fb98#ed271f9e0daf36848a1425e3251837c59113fb98"
 dependencies = [
  "rgb",
  "unicode-width",
